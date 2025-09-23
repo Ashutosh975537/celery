@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+
+<body>
+    <p>This is result page</p>
+
+    {
+    % if result %
+    }
+
+    <h5>Task id : {{result.id}} </h5>
+
+    <h5>Task ID : {{result.task_id}} </h5>
+
+    <h5>Task state : {{result.state}} </h5>
+    <h5>Task status : {{rsult.status}} </h5>
+    <h5>Result value : {{result.result}}</h5>
+
+    {
+    % endif %
+    }
+
+
+</body>
+
+</html>
